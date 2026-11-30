@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T15:00:44Z",
+  "generated_at": "2026-11-30T18:19:40Z",
   "counts": {
     "resolved": 0,
-    "open": 22,
-    "awaiting": 12
+    "open": 21,
+    "awaiting": 13
   },
   "base_rate": null,
   "forecasters": {
@@ -39,14 +39,6 @@
   },
   "resolved": [],
   "open": [
-    {
-      "id": "q-040",
-      "text": "A 2026 Nobel Prize (any category) cites AI / machine learning as central to the awarded work",
-      "category": "science",
-      "resolves": "2026-11-30",
-      "you": null,
-      "claude": 0.17
-    },
     {
       "id": "q-039",
       "text": "Max Verstappen wins the 2026 F1 World Drivers' Championship",
@@ -323,6 +315,15 @@
       "resolves": "2026-09-30",
       "you": null,
       "claude": 0.18,
+      "hint": "manual"
+    },
+    {
+      "id": "q-040",
+      "text": "A 2026 Nobel Prize (any category) cites AI / machine learning as central to the awarded work",
+      "category": "science",
+      "resolves": "2026-11-30",
+      "you": null,
+      "claude": 0.17,
       "hint": "manual"
     }
   ],
