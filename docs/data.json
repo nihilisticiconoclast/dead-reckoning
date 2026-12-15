@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-13T20:53:07Z",
+  "generated_at": "2026-12-15T00:27:31Z",
   "counts": {
     "resolved": 0,
-    "open": 21,
-    "awaiting": 13
+    "open": 20,
+    "awaiting": 14
   },
   "base_rate": null,
   "forecasters": {
@@ -39,14 +39,6 @@
   },
   "resolved": [],
   "open": [
-    {
-      "id": "q-039",
-      "text": "Max Verstappen wins the 2026 F1 World Drivers' Championship",
-      "category": "sport",
-      "resolves": "2026-12-15",
-      "you": null,
-      "claude": 0.33
-    },
     {
       "id": "q-002",
       "text": "EUR/USD closes above 1.16 on 31 Dec 2026",
@@ -315,6 +307,15 @@
       "resolves": "2026-09-30",
       "you": null,
       "claude": 0.18,
+      "hint": "manual"
+    },
+    {
+      "id": "q-039",
+      "text": "Max Verstappen wins the 2026 F1 World Drivers' Championship",
+      "category": "sport",
+      "resolves": "2026-12-15",
+      "you": null,
+      "claude": 0.33,
       "hint": "manual"
     },
     {
