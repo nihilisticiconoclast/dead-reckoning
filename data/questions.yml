@@ -146,6 +146,7 @@ questions:
       threshold: 5
       note: "Resolved automatically against the GitHub REST API"
     forecasts: { you: 0.01, claude: 0.30 }
+    outcome: 0
 
   - id: q-015
     text: "This log contains at least 20 resolved forecasts by 31 Dec 2026"

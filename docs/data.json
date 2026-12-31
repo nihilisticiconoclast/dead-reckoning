@@ -1,148 +1,72 @@
 {
-  "generated_at": "2026-12-30T13:38:48Z",
+  "generated_at": "2026-12-31T13:52:26Z",
   "counts": {
-    "resolved": 0,
-    "open": 20,
-    "awaiting": 14
+    "resolved": 1,
+    "open": 7,
+    "awaiting": 26
   },
-  "base_rate": null,
+  "base_rate": 0,
   "forecasters": {
     "you": {
       "label": "You",
-      "n": 0,
-      "brier": null,
-      "logloss": null,
+      "n": 1,
+      "brier": 0.0001,
+      "logloss": 0.0101,
       "bss": null,
-      "reliability": 0,
+      "reliability": 0.0001,
       "resolution": 0,
-      "uncertainty": null
+      "uncertainty": 0
     },
     "claude": {
       "label": "Claude",
-      "n": 0,
-      "brier": null,
-      "logloss": null,
+      "n": 1,
+      "brier": 0.09,
+      "logloss": 0.3567,
       "bss": null,
-      "reliability": 0,
+      "reliability": 0.09,
       "resolution": 0,
-      "uncertainty": null
+      "uncertainty": 0
     }
   },
   "calibration": {
-    "you": [],
-    "claude": []
+    "you": [
+      {
+        "lo": 0,
+        "hi": 0.1,
+        "n": 1,
+        "mean_forecast": 0.01,
+        "observed": 0
+      }
+    ],
+    "claude": [
+      {
+        "lo": 0.3,
+        "hi": 0.4,
+        "n": 1,
+        "mean_forecast": 0.3,
+        "observed": 0
+      }
+    ]
   },
   "timeseries": {
-    "labels": [],
-    "you": [],
-    "claude": []
+    "labels": "q-014",
+    "you": 0.0001,
+    "claude": 0.09
   },
-  "resolved": [],
-  "open": [
-    {
-      "id": "q-002",
-      "text": "EUR/USD closes above 1.16 on 31 Dec 2026",
-      "category": "fx",
-      "resolves": "2026-12-31",
-      "you": 0.23,
-      "claude": 0.4
-    },
-    {
-      "id": "q-003",
-      "text": "USD/JPY trades above 150 at any point in the second half of 2026",
-      "category": "fx",
-      "resolves": "2026-12-31",
-      "you": 0.55,
-      "claude": 0.8
-    },
-    {
-      "id": "q-005",
-      "text": "The S&P 500 ends 2026 above its 2025 year-end closing level",
-      "category": "equities",
-      "resolves": "2026-12-31",
-      "you": 0.77,
-      "claude": 0.66
-    },
-    {
-      "id": "q-010",
-      "text": "US headline CPI inflation (YoY) falls below 2.0% in at least one monthly print during H2 2026",
-      "category": "macro",
-      "resolves": "2026-12-31",
-      "you": 0.45,
-      "claude": 0.28
-    },
+  "resolved": [
     {
       "id": "q-014",
       "text": "The dead-reckoning repo has at least 5 GitHub stars by 31 Dec 2026",
       "category": "meta",
       "resolves": "2026-12-31",
       "you": 0.01,
-      "claude": 0.3
-    },
-    {
-      "id": "q-015",
-      "text": "This log contains at least 20 resolved forecasts by 31 Dec 2026",
-      "category": "meta",
-      "resolves": "2026-12-31",
-      "you": 0.68,
-      "claude": 0.35
-    },
-    {
-      "id": "q-030",
-      "text": "SpaceX Starship completes an orbital-velocity flight with a controlled reentry in 2026",
-      "category": "space",
-      "resolves": "2026-12-31",
-      "you": null,
-      "claude": 0.78
-    },
-    {
-      "id": "q-032",
-      "text": "SpaceX catches a returning Starship upper stage with the launch tower at least once in 2026",
-      "category": "space",
-      "resolves": "2026-12-31",
-      "you": null,
-      "claude": 0.4
-    },
-    {
-      "id": "q-033",
-      "text": "Apple officially announces a foldable iPhone during 2026",
-      "category": "tech",
-      "resolves": "2026-12-31",
-      "you": null,
-      "claude": 0.2
-    },
-    {
-      "id": "q-034",
-      "text": "A major AI lab publicly labels a released model as 'AGI' / 'artificial general intelligence' in 2026",
-      "category": "tech",
-      "resolves": "2026-12-31",
-      "you": null,
-      "claude": 0.07
-    },
-    {
-      "id": "q-037",
-      "text": "Grand Theft Auto VI is released (available to purchase) before 31 December 2026",
-      "category": "games",
-      "resolves": "2026-12-31",
-      "you": null,
-      "claude": 0.45
-    },
-    {
-      "id": "q-041",
-      "text": "A newly discovered interstellar object is announced between 1 July and 31 December 2026",
-      "category": "space",
-      "resolves": "2026-12-31",
-      "you": null,
-      "claude": 0.38
-    },
-    {
-      "id": "q-043",
-      "text": "Taylor Swift announces or releases a new studio album between 1 July and 31 December 2026",
-      "category": "music",
-      "resolves": "2026-12-31",
-      "you": null,
-      "claude": 0.45
-    },
+      "claude": 0.3,
+      "outcome": 0,
+      "brier_you": 0.0001,
+      "brier_claude": 0.09
+    }
+  ],
+  "open": [
     {
       "id": "q-035",
       "text": "The worldwide #1 highest-grossing film of 2026 is a sequel, franchise entry, or remake (not original IP)",
@@ -211,12 +135,39 @@
       "hint": "manual"
     },
     {
+      "id": "q-002",
+      "text": "EUR/USD closes above 1.16 on 31 Dec 2026",
+      "category": "fx",
+      "resolves": "2026-12-31",
+      "you": 0.23,
+      "claude": 0.4,
+      "hint": "manual"
+    },
+    {
+      "id": "q-003",
+      "text": "USD/JPY trades above 150 at any point in the second half of 2026",
+      "category": "fx",
+      "resolves": "2026-12-31",
+      "you": 0.55,
+      "claude": 0.8,
+      "hint": "manual"
+    },
+    {
       "id": "q-004",
       "text": "FTSE 100 closes above 9,200 on 30 Sep 2026",
       "category": "equities",
       "resolves": "2026-09-30",
       "you": 0.25,
       "claude": 0.38,
+      "hint": "manual"
+    },
+    {
+      "id": "q-005",
+      "text": "The S&P 500 ends 2026 above its 2025 year-end closing level",
+      "category": "equities",
+      "resolves": "2026-12-31",
+      "you": 0.77,
+      "claude": 0.66,
       "hint": "manual"
     },
     {
@@ -256,12 +207,30 @@
       "hint": "manual"
     },
     {
+      "id": "q-010",
+      "text": "US headline CPI inflation (YoY) falls below 2.0% in at least one monthly print during H2 2026",
+      "category": "macro",
+      "resolves": "2026-12-31",
+      "you": 0.45,
+      "claude": 0.28,
+      "hint": "manual"
+    },
+    {
       "id": "q-011",
       "text": "Liverpool are top of the Premier League table on 1 November 2026",
       "category": "football",
       "resolves": "2026-11-01",
       "you": 0.15,
       "claude": 0.25,
+      "hint": "manual"
+    },
+    {
+      "id": "q-015",
+      "text": "This log contains at least 20 resolved forecasts by 31 Dec 2026",
+      "category": "meta",
+      "resolves": "2026-12-31",
+      "you": 0.68,
+      "claude": 0.35,
       "hint": "manual"
     },
     {
@@ -301,6 +270,51 @@
       "hint": "manual"
     },
     {
+      "id": "q-030",
+      "text": "SpaceX Starship completes an orbital-velocity flight with a controlled reentry in 2026",
+      "category": "space",
+      "resolves": "2026-12-31",
+      "you": null,
+      "claude": 0.78,
+      "hint": "manual"
+    },
+    {
+      "id": "q-032",
+      "text": "SpaceX catches a returning Starship upper stage with the launch tower at least once in 2026",
+      "category": "space",
+      "resolves": "2026-12-31",
+      "you": null,
+      "claude": 0.4,
+      "hint": "manual"
+    },
+    {
+      "id": "q-033",
+      "text": "Apple officially announces a foldable iPhone during 2026",
+      "category": "tech",
+      "resolves": "2026-12-31",
+      "you": null,
+      "claude": 0.2,
+      "hint": "manual"
+    },
+    {
+      "id": "q-034",
+      "text": "A major AI lab publicly labels a released model as 'AGI' / 'artificial general intelligence' in 2026",
+      "category": "tech",
+      "resolves": "2026-12-31",
+      "you": null,
+      "claude": 0.07,
+      "hint": "manual"
+    },
+    {
+      "id": "q-037",
+      "text": "Grand Theft Auto VI is released (available to purchase) before 31 December 2026",
+      "category": "games",
+      "resolves": "2026-12-31",
+      "you": null,
+      "claude": 0.45,
+      "hint": "manual"
+    },
+    {
       "id": "q-038",
       "text": "Novak Djokovic wins the 2026 Wimbledon or US Open men's singles title",
       "category": "sport",
@@ -325,6 +339,24 @@
       "resolves": "2026-11-30",
       "you": null,
       "claude": 0.17,
+      "hint": "manual"
+    },
+    {
+      "id": "q-041",
+      "text": "A newly discovered interstellar object is announced between 1 July and 31 December 2026",
+      "category": "space",
+      "resolves": "2026-12-31",
+      "you": null,
+      "claude": 0.38,
+      "hint": "manual"
+    },
+    {
+      "id": "q-043",
+      "text": "Taylor Swift announces or releases a new studio album between 1 July and 31 December 2026",
+      "category": "music",
+      "resolves": "2026-12-31",
+      "you": null,
+      "claude": 0.45,
       "hint": "manual"
     }
   ],
